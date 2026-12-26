@@ -1,6 +1,6 @@
 # Redesigning the data science and model development workflow
 
-**Example:** a bank builds a model to detect account-takeover fraud. All numbers are illustrative.
+**Example:** For an org that  builds ML and datascience model .. All numbers are illustrative.
 
 **What bus factor changes:** the efficient team is 6 people, but four of its five roles then depend on one person. Adding backups takes the recommended team to **7**.
 
